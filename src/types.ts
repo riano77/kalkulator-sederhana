@@ -8,6 +8,8 @@ export enum AppMode {
   SCIENTIFIC = 'scientific',
   CONVERTER = 'converter',
   HISTORY = 'history',
+  AI_SOLVER = 'ai_solver',
+  BILL_SPLITTER = 'bill_splitter',
 }
 
 export interface CalculationResult {
